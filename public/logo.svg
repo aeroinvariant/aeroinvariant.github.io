@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<title>AeroInvariant Studio — proposed monogram</title>
+<rect x="12" y="12" width="488" height="488" rx="112" fill="#111C3A"/>
+<!-- A folded invariant loop, with a deliberately open return path. -->
+<path d="M122 335 L240 139 Q253 118 266 139 L383 335 Q396 358 372 370 L316 398 Q299 407 284 394 L166 292" fill="none" stroke="#72C8FF" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M122 335 Q105 362 136 378 L180 399 Q194 406 209 391 L311 275" fill="none" stroke="#A69AFE" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="311" cy="275" r="19" fill="#F5F8FF" stroke="#111C3A" stroke-width="7"/>
+</svg>
